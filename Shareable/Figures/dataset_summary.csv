@@ -1,0 +1,10 @@
+Feature,Value
+Total Patients,3000
+Mortality Rate,31.47%
+ICU Rate,90.67%
+Complications Rate,89.77%
+EHR Dim,30
+Time-series Dim,48x6
+Image Dim,128
+Notes Dim,256
+Surgery Dim,15
